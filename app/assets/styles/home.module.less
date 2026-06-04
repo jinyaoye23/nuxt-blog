@@ -1,0 +1,175 @@
+.home {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+
+  .header {
+    margin-bottom: 40px;
+    
+    h1 {
+      font-size: 32px;
+      color: #333;
+      margin-bottom: 20px;
+    }
+    
+    .searchBox {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+      
+      input {
+        flex: 1;
+        padding: 10px 15px;
+        border: 1px solid #e0e0e0;
+        border-radius: 4px;
+        font-size: 14px;
+        
+        &:focus {
+          outline: none;
+          border-color: #1890ff;
+        }
+      }
+      
+      button {
+        padding: 10px 25px;
+        background: #1890ff;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 14px;
+        
+        &:hover {
+          background: #40a9ff;
+        }
+        
+        &:disabled {
+          opacity: 0.5;
+          cursor: not-allowed;
+        }
+      }
+    }
+  }
+
+  .loading,
+  .error {
+    text-align: center;
+    padding: 60px 20px;
+    font-size: 16px;
+  }
+
+  .error {
+    color: #ff4d4f;
+  }
+
+  .articleList {
+    display: grid;
+    gap: 20px;
+  }
+
+  .articleCard {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    transition: box-shadow 0.3s ease;
+    background: white;
+    
+    &:hover {
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+    
+    a {
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+    
+    .coverImage {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 4px;
+      margin-bottom: 15px;
+    }
+    
+    h2 {
+      font-size: 22px;
+      margin-bottom: 10px;
+      color: #333;
+    }
+    
+    .excerpt {
+      color: #666;
+      font-size: 14px;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+    
+    .meta {
+      display: flex;
+      gap: 15px;
+      color: #999;
+      font-size: 13px;
+      margin-bottom: 10px;
+      
+      .author,
+      .date,
+      .views {
+        display: inline-flex;
+        align-items: center;
+      }
+    }
+    
+    .tags {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      
+      .tag {
+        background: #f0f0f0;
+        padding: 4px 10px;
+        border-radius: 4px;
+        font-size: 12px;
+        color: #666;
+        
+        &:hover {
+          background: #e0e0e0;
+        }
+      }
+    }
+  }
+
+  .pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 40px;
+    padding: 20px 0;
+    
+    button {
+      padding: 8px 16px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      cursor: pointer;
+      background: white;
+      font-size: 14px;
+      transition: all 0.3s ease;
+      
+      &:hover:not(:disabled) {
+        border-color: #1890ff;
+        color: #1890ff;
+      }
+      
+      &:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+      }
+    }
+    
+    span {
+      font-size: 14px;
+      color: #666;
+    }
+  }
+}

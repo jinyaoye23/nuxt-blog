@@ -1,0 +1,32 @@
+@primary: #111;
+@muted: #666;
+
+.articleDetail {
+  max-width: 780px;
+  margin: 36px auto;
+  padding: 24px;
+  background: #fff;
+  color: @primary;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(15,15,15,0.04);
+}
+.loading, .error { text-align: center; padding: 24px; color: @muted }
+.article header { margin-bottom: 18px }
+.article h1 { font-size: 28px; margin: 0 0 8px }
+.meta { display:flex; gap:12px; align-items:center; color:@muted; font-size:13px }
+.avatar { width:36px; height:36px; border-radius:50%; object-fit:cover; margin-right:8px }
+.coverImage { width:100%; max-height:420px; object-fit:cover; border-radius:6px; margin:16px 0 }
+.content { line-height:1.85; font-size:16px; color:#222 }
+.content img { max-width:100%; height:auto; display:block; margin:12px 0 }
+.content pre { background:#0f1724; color:#e6eef8; padding:12px; border-radius:6px; overflow:auto }
+.content code { background:#f5f7fa; padding:2px 6px; border-radius:4px }
+.categoryTags { margin-top:8px }
+.tag { display:inline-block; margin-right:6px; color:@muted }
+
+.backButton { background: transparent; border: none; color: @primary; font-size:14px; padding:6px 8px; cursor:pointer; margin-bottom:8px }
+
+@media (max-width:720px) {
+  .articleDetail { padding:16px; margin:16px }
+  .article h1 { font-size:22px }
+  .content { font-size:15px }
+}
